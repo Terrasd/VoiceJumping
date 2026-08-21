@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - AudioController
+  - Death
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: paral-1
+    uniqueID: 4242183361
+    locked: 0
+  - name: paral-2
+    uniqueID: 3777850781
+    locked: 0
+  - name: paral-3
+    uniqueID: 657545685
+    locked: 0
+  - name: paral-4
+    uniqueID: 877118661
+    locked: 0
+  - name: PlayerSortLayer
+    uniqueID: 911008419
+    locked: 0
+  - name: PlatformsSortLayer
+    uniqueID: 1314830713
+    locked: 0
+  - name: UIPlayer
+    uniqueID: 252240545
+    locked: 0
